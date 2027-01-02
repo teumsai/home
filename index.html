@@ -17,11 +17,11 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta property="og:title" content="극단틈새 | 바로가기">
 <meta property="og:description" content="카페, 틈새 일정(구글 캘린더), 대관, 의상·소품 대여, 공지방과 소통방을 한곳에서 열어보세요.">
-<meta property="og:image" content="https://teumsai.github.io/home/home-share.png">
+<meta property="og:image" content="https://teumsai.github.io/home/home-share-v2.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="직장인극단 틈새 로고와 틈새 바로가기 제목">
+<meta property="og:image:alt" content="틈새 바로가기 - 카페, 일정, 인스타그램, 카톡방, 대관, 의상 대여를 한 화면에">
 <meta property="og:url" content="https://teumsai.github.io/home/">
 <style>
 *{box-sizing:border-box}
@@ -58,10 +58,10 @@ a.today{padding:10px 6px;margin:-22px 0 10px;border-radius:10px}a.today:after{co
 [hidden]{display:none!important}.primary small{display:none}.menu-edit-row{display:flex;justify-content:center;gap:16px;margin:14px 0 0}.link-btn{background:none;border:0;color:var(--blue);font:inherit;font-size:.9375rem;font-weight:500;padding:10px 6px;min-height:44px;cursor:pointer}nav.editing .group a:after{display:none}nav.editing a{cursor:default}nav.editing a.off{opacity:.45}.ed{display:none;margin-left:auto;gap:0;flex:none;margin-right:-6px}nav.editing .ed{display:flex}.ed button{width:34px;height:34px;border-radius:10px;border:0;background:none;color:var(--arrow);cursor:pointer;padding:0;display:grid;place-items:center}.ed button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.ed button:active{background:var(--tap)}.ed button:disabled{opacity:.25}.ed .eye{margin-left:4px}nav.editing a.off .eye{color:var(--blue)}.menu-hint{text-align:center;font-size:.875rem;color:var(--secondary);margin:-6px 0 12px}.today+.bday{margin-top:-14px}.bday{align-items:flex-start;gap:6px}.bday .cake{width:auto;margin:.05em 0 0 -2px;flex:none;font-size:.8125rem;line-height:1.2}
 .mybtn{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--secondary);display:grid;place-items:center;cursor:pointer;position:relative;padding:0}
 .mybtn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
-dialog#my{border:0;padding:0;margin:auto auto 0;width:100%;max-width:510px;background:var(--bg);color:var(--ink);border-radius:24px 24px 0 0;max-height:90svh}
-dialog#my::backdrop{background:rgba(0,0,0,.35)}
-@media(prefers-color-scheme:dark){dialog#my{background:#141416;box-shadow:0 -1px 0 rgba(255,255,255,.16),0 -12px 40px rgba(0,0,0,.6)}dialog#my::backdrop{background:rgba(0,0,0,.65)}.calc{background:#232326}.seg{background:#232326}.seg button[aria-selected=true]{background:#3a3a3e}}
-@media(min-width:600px){dialog#my{margin:auto;border-radius:24px}}
+dialog#my,dialog#add{border:0;padding:0;margin:auto auto 0;width:100%;max-width:510px;background:var(--bg);color:var(--ink);border-radius:24px 24px 0 0;max-height:90svh}
+dialog#my::backdrop,dialog#add::backdrop{background:rgba(0,0,0,.35)}
+@media(prefers-color-scheme:dark){dialog#my,dialog#add{background:#141416;box-shadow:0 -1px 0 rgba(255,255,255,.16),0 -12px 40px rgba(0,0,0,.6)}dialog#my::backdrop,dialog#add::backdrop{background:rgba(0,0,0,.65)}.calc{background:#232326}.seg{background:#232326}.seg button[aria-selected=true]{background:#3a3a3e}}
+@media(min-width:600px){dialog#my,dialog#add{margin:auto;border-radius:24px}}
 .my-in{padding:18px 20px calc(22px + env(safe-area-inset-bottom))}
 .my-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.my-top h2{margin:0;font-size:1.25rem}
 .my-x{border:0;background:var(--card);border-radius:50%;width:36px;height:36px;font-size:1.1rem;color:var(--secondary);cursor:pointer;padding:0;min-height:auto}
@@ -82,32 +82,39 @@ dialog#my::backdrop{background:rgba(0,0,0,.35)}
 .promo{margin-top:10px}.promo summary{justify-content:flex-start;font-size:.9375rem;min-height:36px;color:var(--blue);cursor:pointer;list-style:none}.promo summary::-webkit-details-marker{display:none}.promo label{margin-top:8px}.promo small{display:block;margin-top:6px;font-size:.8125rem;color:var(--secondary)}
 .checks{display:grid;gap:6px;margin-top:12px}.checks label{display:flex;align-items:center;gap:9px;margin:0;font-size:.9375rem;color:var(--ink);cursor:pointer;min-height:36px}.checks input{width:20px;height:20px;margin:0;accent-color:var(--blue);flex:none;padding:0}
 .ms li .no{display:inline;font-size:.875rem;color:var(--secondary);font-weight:500}
-.tip{margin-top:12px}.tip summary{justify-content:flex-start;font-size:.9375rem;min-height:40px}.tip p{margin:6px 2px;font-size:.9375rem;color:var(--secondary);text-align:left}.tip b{display:inline;font-size:inherit;color:var(--ink)}
+.kt{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:18px;padding:12px 12px 12px 16px;margin:0 0 16px}.kt span{flex:1;min-width:0}.kt b{font-size:.9375rem}.kt small{margin-top:1px}a.kt-btn{flex:none;background:var(--blue);color:#fff;font-size:.9375rem;font-weight:600;border-radius:12px;padding:10px 14px;min-height:44px}@media(prefers-color-scheme:dark){a.kt-btn{color:#000}}a.kt-btn:active{background:var(--blue);opacity:.8}@media(hover:hover){a.kt-btn:hover{background:var(--blue);opacity:.9}}
+.kt{flex-wrap:wrap}.kt .step{display:block;font-style:normal;font-size:.75rem;font-weight:700;color:var(--blue);margin-bottom:2px}.install-row{display:flex;justify-content:center;margin:6px 0 0}.install-row .link-btn{width:auto;display:flex;align-items:center;gap:8px}.install-row svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}#add-hint{overflow-wrap:anywhere;text-align:center}.add-step{display:inline-block;font-size:.8125rem;font-weight:700;color:var(--blue);margin-bottom:4px}.add-lead{margin:0 0 14px;color:var(--secondary);font-size:.9375rem}.steps{list-style:none;margin:0;padding:0;background:var(--card);border-radius:18px}.steps li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;font-size:1rem;line-height:1.45}.steps li+li{border-top:1px solid var(--line)}.steps .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-size:.875rem;font-weight:700;display:grid;place-items:center;margin-top:1px}@media(prefers-color-scheme:dark){.steps .n{color:#000}}.key{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:26px;padding:0 6px;border-radius:8px;background:var(--tap);color:var(--ink);font-weight:700;vertical-align:-6px;margin:0 2px}.key svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#add b{display:inline;font-size:inherit;font-weight:700}#add .steps small{display:block;margin-top:3px}.add-note{margin:12px 4px 0;font-size:.875rem;color:var(--secondary)}.add-note b{display:inline;font-size:inherit;color:var(--ink)}.add-main{display:block;text-align:center;background:var(--blue);color:#fff;font-weight:700;font-size:1.0625rem;border-radius:14px;padding:15px;margin:0 0 12px;border:0;width:100%;cursor:pointer;font-family:inherit}@media(prefers-color-scheme:dark){.add-main{color:#000}}.add-sub{margin-top:14px}.add-sub summary{font-size:.875rem;min-height:40px}.add-ok{margin:10px 2px 0;font-size:.9375rem;color:var(--secondary)}.tip{margin-top:12px}.tip summary{justify-content:flex-start;font-size:.9375rem;min-height:40px}.tip p{margin:6px 2px;font-size:.9375rem;color:var(--secondary);text-align:left}.tip b{display:inline;font-size:inherit;color:var(--ink)}
+/* 일정·대관·의상·인스타 아이콘: Tabler Icons (MIT, https://tabler.io/icons) */
+i svg[viewBox="0 0 24 24"]{width:76%;height:76%;stroke-width:1.8}
+.primary a,.group{box-shadow:0 1px 2px rgba(0,0,0,.04),0 0 0 1px rgba(0,0,0,.035)}
+@media(prefers-color-scheme:dark){.primary a,.group{box-shadow:0 0 0 1px rgba(255,255,255,.06)}}
 </style></head>
 <body><main>
 <header><svg viewBox="0 0 718 448" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="123" y="0" width="276" height="49"/><rect x="184" y="80" width="215" height="49"/><rect x="123" y="160" width="276" height="49"/><rect x="0" y="239" width="399" height="49"/><rect x="123" y="319" width="276" height="49"/><rect x="184" y="399" width="215" height="49"/><rect x="430" y="0" width="48" height="448"/><rect x="509" y="184" width="49" height="264"/><rect x="589" y="92" width="49" height="356"/><rect x="669" y="0" width="49" height="448"/></g></svg><h1>극단틈새<span class="sep" aria-hidden="true">|</span>바로가기</h1><button type="button" class="mybtn" id="mybtn" aria-label="틈새 D-day 계산기" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg></button></header>
 <a id="today" class="today" href="https://calendar.google.com/calendar/u/0/embed?height=600&amp;wkst=1&amp;ctz=Asia/Seoul&amp;showPrint=0&amp;src=dGV1bXNhaS4xOTk3QGdtYWlsLmNvbQ&amp;src=dXNnMjM1cmo1aDVqdDNpZG05YTBlc2RsMTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;src=azJmOGY1OGQ2NWpxOTluNDFlanBhMHA0ZGNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;src=dGZkNm9nNmdoNHJrdXJxY3RyOHE1dXNnbGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;color=%23039be5&amp;color=%23009688&amp;color=%23f4511e&amp;color=%23f6bf26" aria-live="polite"><span class="dot"></span><span id="today-text">오늘 극장 일정 확인 중…</span></a>
 <p id="bday" class="today bday" hidden><span class="cake" aria-hidden="true">🎂</span><span id="bday-text"></span></p>
+<div id="kt" class="kt" hidden><span><em class="step">홈 화면에 추가하기 · 1/2단계</em><b id="kt-title">먼저 Safari에서 열어 주세요</b><small>카톡 안에서는 홈 화면에 추가할 수 없어요</small></span><a id="kt-open" class="kt-btn" href="#">Safari에서 열기</a></div>
 <nav aria-label="단원 바로가기">
 <div class="primary" id="menu-top">
 <a data-id="cafe" href="https://cafe.naver.com/playteumsai"><i aria-hidden="true" style="--accent:#00b653;--soft:rgba(0,182,83,0.14)"><svg viewBox="0 0 28 28"><path fill="currentColor" stroke="none" d="M3 10h17v6a8 8 0 0 1-8 8h-1a8 8 0 0 1-8-8Z"/><path d="M19 11h2.5a4 4 0 0 1 0 8H19"/><path fill="currentColor" stroke="none" d="M10 8C9 3 14 2 18 2c0 5-4 7-8 6Z"/></svg></i><span><b>네이버 카페</b></span></a>
-<a data-id="calendar" href="https://calendar.google.com/calendar/u/0/embed?height=600&amp;wkst=1&amp;ctz=Asia/Seoul&amp;showPrint=0&amp;src=dGV1bXNhaS4xOTk3QGdtYWlsLmNvbQ&amp;src=dXNnMjM1cmo1aDVqdDNpZG05YTBlc2RsMTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;src=azJmOGY1OGQ2NWpxOTluNDFlanBhMHA0ZGNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;src=dGZkNm9nNmdoNHJrdXJxY3RyOHE1dXNnbGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;color=%23039be5&amp;color=%23009688&amp;color=%23f4511e&amp;color=%23f6bf26"><i aria-hidden="true" style="--accent:#2874e8;--soft:rgba(40,116,232,0.14)"><svg viewBox="0 0 28 28"><rect x="3" y="5" width="22" height="20" rx="4"/><path d="M9 3v5m10-5v5M3 11h22M8 16h1m4.5 0h1M19 16h1M8 20h1m4.5 0h1M19 20h1"/></svg></i><span><b>틈새 일정</b><small>공식·공연·대관 일정 (구글 캘린더)</small></span></a>
+<a data-id="calendar" href="https://calendar.google.com/calendar/u/0/embed?height=600&amp;wkst=1&amp;ctz=Asia/Seoul&amp;showPrint=0&amp;src=dGV1bXNhaS4xOTk3QGdtYWlsLmNvbQ&amp;src=dXNnMjM1cmo1aDVqdDNpZG05YTBlc2RsMTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;src=azJmOGY1OGQ2NWpxOTluNDFlanBhMHA0ZGNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;src=dGZkNm9nNmdoNHJrdXJxY3RyOHE1dXNnbGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;color=%23039be5&amp;color=%23009688&amp;color=%23f4511e&amp;color=%23f6bf26"><i aria-hidden="true" style="--accent:#2874e8;--soft:rgba(40,116,232,0.14)"><svg viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12"/><path d="M16 3l0 4"/><path d="M8 3l0 4"/><path d="M4 11l16 0"/><path d="M8 15h2v2h-2l0 -2"/></svg></i><span><b>틈새 일정</b><small>공식·공연·대관 일정 (구글 캘린더)</small></span></a>
 </div>
 <div class="group" id="menu-list">
-<a data-id="booking" href="https://teumsai.github.io/booking/"><i aria-hidden="true" style="--accent:#087bf1;--soft:rgba(8,123,241,0.14)"><svg viewBox="0 0 28 28"><path d="M5 5.5h18a2 2 0 0 1 2 2v3.5a3 3 0 0 0 0 6v3.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V17a3 3 0 0 0 0-6V7.5a2 2 0 0 1 2-2Z"/><path d="m9.5 14 3 3 6-6"/></svg></i><span><b>대관시스템</b><small>대관 신청 · 예약 조회 · 취소</small></span></a>
-<a data-id="costume" href="https://teumsai-costume.netlify.app/"><i aria-hidden="true" style="--accent:#8657cf;--soft:rgba(134,87,207,0.14)"><svg viewBox="0 0 28 28"><path d="M11 7a3 3 0 1 1 4 2.83c-1 .4-1 1-1 2.4L2.8 20A1.3 1.3 0 0 0 3.5 22h21a1.3 1.3 0 0 0 .7-2L14 12.23"/></svg></i><span><b>의상·소품 대여</b><small>대여 · 반납 · 등록</small></span></a>
-<a data-id="notice" href="https://open.kakao.com/o/gMW6HXZf"><i aria-hidden="true" class="kk"><svg viewBox="0 0 28 28"><path fill="currentColor" stroke="none" d="M14 5C8.5 5 4 8.5 4 12.8c0 2.8 1.9 5.2 4.7 6.6l-1 3.8c-.1.4.3.7.6.5l4.5-3c.4 0 .8.1 1.2.1 5.5 0 10-3.5 10-7.9S19.5 5 14 5Z"/></svg></i><span><b>틈새 공지방</b><small><em>정단원 전용</em> · 공식 공지</small></span></a>
-<a data-id="talk" href="https://open.kakao.com/o/g0t3Frai"><i aria-hidden="true" class="kk"><svg viewBox="0 0 28 28"><path fill="currentColor" stroke="none" d="M14 5C8.5 5 4 8.5 4 12.8c0 2.8 1.9 5.2 4.7 6.6l-1 3.8c-.1.4.3.7.6.5l4.5-3c.4 0 .8.1 1.2.1 5.5 0 10-3.5 10-7.9S19.5 5 14 5Z"/></svg></i><span><b>틈새 소통방</b><small><em>정단원 전용</em> · 단원 간 자유 대화</small></span></a>
+<a data-id="instagram" href="https://www.instagram.com/playteumsai/"><i aria-hidden="true" style="--accent:#e1306c;--soft:rgba(225,48,108,0.14)"><svg viewBox="0 0 24 24"><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10"/><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0"/><path d="M17 7v.01"/></svg></i><span><b>틈새 인스타그램</b><small>공식 계정 · 공연 소식</small></span></a>
+<a data-id="notice" href="https://open.kakao.com/o/gMW6HXZf"><i aria-hidden="true" class="kk"><svg viewBox="0 0 28 28"><path fill="currentColor" stroke="none" d="M14 5C8.5 5 4 8.5 4 12.8c0 2.8 1.9 5.2 4.7 6.6l-1 3.8c-.1.4.3.7.6.5l4.5-3c.4 0 .8.1 1.2.1 5.5 0 10-3.5 10-7.9S19.5 5 14 5Z"/></svg></i><span><b>틈새 공지방</b><small><em>정단원 전용</em> · 카톡 공식 공지</small></span></a>
+<a data-id="talk" href="https://open.kakao.com/o/g0t3Frai"><i aria-hidden="true" class="kk"><svg viewBox="0 0 28 28"><path fill="currentColor" stroke="none" d="M14 5C8.5 5 4 8.5 4 12.8c0 2.8 1.9 5.2 4.7 6.6l-1 3.8c-.1.4.3.7.6.5l4.5-3c.4 0 .8.1 1.2.1 5.5 0 10-3.5 10-7.9S19.5 5 14 5Z"/></svg></i><span><b>틈새 소통방</b><small><em>정단원 전용</em> · 카톡 자유 대화</small></span></a>
+<a data-id="booking" href="https://teumsai.github.io/booking/"><i aria-hidden="true" style="--accent:#e8740c;--soft:rgba(232,116,12,0.13)"><svg viewBox="0 0 24 24"><path d="M15 5l0 2"/><path d="M15 11l0 2"/><path d="M15 17l0 2"/><path d="M5 5h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-3a2 2 0 0 0 0 -4v-3a2 2 0 0 1 2 -2"/></svg></i><span><b>대관시스템</b><small><em>단원 전용</em> · 대관 신청 · 예약 조회 · 취소</small></span></a>
+<a data-id="costume" href="https://teumsai-costume.netlify.app/"><i aria-hidden="true" style="--accent:#8657cf;--soft:rgba(134,87,207,0.14)"><svg viewBox="0 0 24 24"><path d="M14 6a2 2 0 1 0 -4 0c0 1.667 .67 3 2 4h-.008l7.971 4.428a2 2 0 0 1 1.029 1.749v.823a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-.823a2 2 0 0 1 1.029 -1.749l7.971 -4.428"/></svg></i><span><b>의상·소품 대여</b><small>대여 · 반납 · 등록</small></span></a>
 </div>
 
 <div id="menu-hidden" hidden></div>
 </nav>
 <p class="menu-edit-row"><button type="button" id="menu-edit" class="link-btn">메뉴 순서 바꾸기</button></p>
-<details id="install-help"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 12h10M12 7v10"/></svg>홈 화면에 추가하는 방법</summary>
-<p><strong>아이폰</strong>Safari에서 이 페이지를 열고 공유 버튼을 누른 뒤 ‘홈 화면에 추가’를 선택하세요.</p>
-<p><strong>안드로이드</strong>Chrome에서 오른쪽 위 ⋮ 메뉴를 누르고 ‘홈 화면에 추가’를 선택하세요.</p>
-<p>카카오톡에서 열었다면 아래 주소를 복사해 Safari나 Chrome에 붙여 넣으세요.</p>
-<button type="button" id="copy">틈새 바로가기 주소 복사</button><p id="hint" role="status"></p></details>
+<p class="install-row" id="install-help"><button type="button" id="add-btn" class="link-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 12h10M12 7v10"/></svg>홈 화면에 추가하기</button></p>
+<dialog id="add" aria-labelledby="add-title"><div class="my-in">
+<div class="my-top"><h2 id="add-title" tabindex="-1" style="outline:none">홈 화면에 추가하기</h2><button type="button" class="my-x" id="add-x" aria-label="닫기">✕</button></div>
+<div id="add-body"></div>
+</div></dialog>
 <dialog id="my" aria-labelledby="my-title"><div class="my-in">
 <div class="my-top"><h2 id="my-title" tabindex="-1" autofocus style="outline:none">틈새 D-day 계산기</h2><button type="button" class="my-x" id="my-x" aria-label="닫기">✕</button></div>
 <div class="seg" role="tablist"><button type="button" role="tab" data-tab="with" aria-selected="true">함께한 날</button><button type="button" role="tab" data-tab="ret" aria-selected="false">준단원 복귀</button><button type="button" role="tab" data-tab="stage" aria-selected="false">후원단원</button></div>
@@ -139,26 +146,128 @@ dialog#my::backdrop{background:rgba(0,0,0,.35)}
 <section class="calc" data-panel="stage" hidden>
 <div class="res" id="r-stage"></div>
 <details class="tip" open><summary>후원단원은요</summary>
-<p>1월 안에 신청하면 <b>그해 12월 31일까지</b> 배우, 목소리 출연, 페스티발, 연출 등 무대에 서는 활동을 쉬어요.</p>
+<p>1월 안에 신청하면 <b>그해 12월 31일까지</b> 배우, 목소리 출연, 페스티발, 연출처럼 <b>무대에 서는 활동</b>만 쉬어요. 스태프로는 언제든 함께할 수 있어요.</p>
 <p><b>다음 해 1월 1일</b>부터 다시 무대에 설 수 있어요. (2027년 시범 운영)</p></details>
 </section>
 </div></dialog>
 </main><script>
-const url='https://teumsai.github.io/home';
-document.getElementById('copy').onclick=async()=>{const hint=document.getElementById('hint');try{await navigator.clipboard.writeText(url);hint.textContent='주소를 복사했어요.'}catch{hint.textContent=url}};
+const url=new URL('./',location.href).href;
 if(navigator.standalone)document.getElementById('install-help').hidden=true;
-if(matchMedia('(display-mode:standalone)').matches||navigator.standalone)document.querySelectorAll('nav a,#today').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+const standalone=matchMedia('(display-mode:standalone)').matches||!!navigator.standalone;
+if(standalone)document.querySelectorAll('nav a,#today').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
 
-// ---- 메뉴 순서: 각자 휴대폰에 저장. 위 두 개는 큰 타일, 나머지는 목록 ----
+// ---- 홈 화면에 추가하기 ----
+// 흐름: 카톡방 링크 → (카톡 안) 1/2단계 "Safari/브라우저에서 열기" → 기본 브라우저가 ?add=1 로 열리면 2/2단계 안내 창이 자동으로 뜬다.
 (function(){
-  const MK='teumsai-menu',nav=document.querySelector('nav'),top=document.getElementById('menu-top'),list=document.getElementById('menu-list'),hid=document.getElementById('menu-hidden'),btn=document.getElementById('menu-edit');
-  const items={};nav.querySelectorAll('a[data-id]').forEach(a=>{items[a.dataset.id]=a;a.insertAdjacentHTML('beforeend','<span class="ed"><button type="button" data-mv="-1" aria-label="위로"><svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></button><button type="button" data-mv="1" aria-label="아래로"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="eye" data-eye aria-label="숨기기"><svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.8"/></svg></button></span>');});
-  const DEF=Object.keys(items);
+  const ua=navigator.userAgent,kakao=/KAKAOTALK/i.test(ua),ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),android=/Android/i.test(ua),samsung=/SamsungBrowser/i.test(ua);
+  // 카톡 말고도 홈 화면 추가가 안 되는 앱 안 브라우저(밴드·네이버 앱·인스타 등): 주소 복사로 안내
+  const inapp=!kakao&&/NAVER\(inapp|\bBAND\/|Instagram|FBAN|FBAV|\bLine\/|DaumApps|everytimeApp|; wv\)/i.test(ua);
+  const dlg=document.getElementById('add'),body=document.getElementById('add-body');
+  const target=ios?'Safari':'브라우저';
+  // 카톡에서 넘어왔는지(?add=1)는 처음에 한 번만 읽고, 주소는 바로 깨끗이 한다(홈 화면에 추가될 주소).
+  const q=new URLSearchParams(location.search),arrived=q.has('add');
+  let fromKakao=arrived;
+  try{if(arrived)sessionStorage.setItem('teumsai-add','1');else fromKakao=sessionStorage.getItem('teumsai-add')==='1';}catch(e){}
+  if(arrived){q.delete('add');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);}
+  const SHARE='<span class="key" role="img" aria-label="공유 버튼"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 17.5 10H16"/></svg></span>';
+  const K=t=>'<span class="key">'+t+'</span>';
+  const ol=a=>'<ol class="steps">'+a.map((t,i)=>'<li><span class="n">'+(i+1)+'</span><span>'+t+'</span></li>').join('')+'</ol>';
+  const extHref=()=>{const u=new URL(url);u.searchParams.set('add','1');return 'kakaotalk://web/openExternal?url='+encodeURIComponent(u.href);};
+  let deferred=null,timer=0;
+  const IOS=ol([SHARE+' <b>공유</b> 버튼을 눌러요.<small>화면 아래나 오른쪽 위에 있어요.<br>없으면 '+K('⋯')+' 안에 있어요.</small>','목록을 아래로 내려 <b>‘홈 화면에 추가’</b>를 눌러요.','오른쪽 위 <b>‘추가’</b>를 누르면 끝!'])
+    +'<p class="add-note">Chrome을 쓰고 있다면 주소창 오른쪽 '+SHARE+' 버튼에서 같은 순서로 하면 돼요.</p>';
+  const CHROME=ol(['오른쪽 위 '+K('⋮')+' 메뉴를 눌러요.','<b>‘홈 화면에 추가’</b>를 눌러요.<small>‘앱 설치’로 보일 수도 있어요.</small>','<b>‘추가’</b>(또는 ‘설치’)를 누르면 끝!']);
+  const SAMSUNG=ol(['아래쪽 '+K('≡')+' 메뉴를 눌러요.','<b>‘현재 페이지 추가’</b>를 눌러요.','<b>‘홈 화면’</b>을 고르면 끝!']);
+  const AND=samsung
+    ?SAMSUNG+'<p class="add-note"><b>Chrome</b>이면 오른쪽 위 '+K('⋮')+' → ‘홈 화면에 추가’예요.</p>'
+    :CHROME+'<p class="add-note"><b>삼성 인터넷</b>이면 아래쪽 '+K('≡')+' → ‘현재 페이지 추가’ → ‘홈 화면’이에요.</p>';
+  const COPY='<button type="button" id="add-copy">틈새 바로가기 주소 복사</button><p class="add-ok" id="add-hint" role="status"></p>';
+  const copySteps=ol(['아래 버튼으로 주소를 복사해요.',(ios?'Safari를':'Chrome이나 삼성 인터넷을')+' 열고 주소창에 붙여 넣어요.','열린 화면의 <b>‘홈 화면에 추가하기’</b>를 눌러요.'])+'<div style="margin-top:12px">'+COPY+'</div>';
+  const installBtn='<button type="button" class="add-main" id="add-install">홈 화면에 바로 추가</button><p class="add-note" id="add-install-note" style="margin:-4px 4px 14px">버튼이 안 되면 아래 순서로 해 주세요.</p>';
+  function render(){
+    let h='';
+    if(kakao){
+      h='<span class="add-step">1/2단계</span><p class="add-lead">카톡 안에서는 홈 화면에 추가할 수 없어요. 아래 버튼을 눌러 <b>'+target+'</b>에서 열어 주세요. 열리면 다음 단계를 바로 알려 드려요.</p>'
+        +'<a class="add-main" id="add-ext" href="'+extHref()+'">'+target+'에서 열기</a>'
+        +'<details class="add-sub" id="add-fallback"><summary>버튼을 눌러도 안 넘어가요</summary>'+copySteps+'</details>';
+    }else if(inapp){
+      h='<span class="add-step">1/2단계</span><p class="add-lead">이 앱 안에서는 홈 화면에 추가할 수 없어요. 주소를 복사해서 '+(ios?'Safari':'인터넷 앱')+'에서 열어 주세요.</p>'+copySteps;
+    }else if(ios||android){
+      h='<span class="add-step">'+(fromKakao?'2/2단계 · ':'')+'한 번만 해 두면 돼요</span><p class="add-lead">홈 화면에 추가하면 앱처럼 바로 열려요.</p>';
+      if(android&&deferred)h+=installBtn;
+      h+='<div id="add-steps">'+(ios?IOS:AND)+'</div>';
+      h+='<details class="add-sub"><summary>'+(ios?'안드로이드':'아이폰')+' 안내 보기</summary>'+(ios?CHROME:IOS)+'</details>';
+      h+='<details class="add-sub"><summary>카톡·밴드 같은 앱 안에서 열었어요</summary>'+copySteps+'</details>';
+    }else{
+      h='<p class="add-lead">휴대폰에서 이 주소를 열어 주세요. 카톡방 링크를 눌러도 돼요.</p>'+COPY
+        +'<details class="add-sub"><summary>아이폰 안내</summary>'+IOS+'</details><details class="add-sub"><summary>안드로이드 안내</summary>'+CHROME+'</details>';
+    }
+    body.innerHTML=h;wire();
+  }
+  function wire(){
+    const c=document.getElementById('add-copy');
+    if(c)c.onclick=async()=>{const hint=document.getElementById('add-hint');try{await navigator.clipboard.writeText(url);hint.textContent='주소를 복사했어요. 브라우저 주소창에 붙여 넣어 주세요.'}catch{hint.textContent=url}};
+    const ext=document.getElementById('add-ext');if(ext)ext.onclick=watchExt;
+    const ins=document.getElementById('add-install');
+    if(ins)ins.onclick=async()=>{
+      const d=deferred;deferred=null;let r=null;
+      try{await d.prompt();r=await d.userChoice;}catch(e){}
+      if(r&&r.outcome==='accepted')body.innerHTML='<p class="add-lead" style="margin:6px 0 4px"><b>추가했어요!</b> 홈 화면에서 ‘틈새 바로가기’를 찾아보세요.</p>';
+      else{ins.remove();const n=document.getElementById('add-install-note');n&&n.remove();}
+    };
+  }
+  // 카톡 → 브라우저 전환이 안 되면(2.5초 동안 화면을 한 번도 떠나지 않으면) 대신 방법을 펼쳐 준다.
+  function watchExt(){
+    clearTimeout(timer);
+    let left=false;const mark=()=>{left=true};const vis=()=>{if(document.hidden)left=true};
+    addEventListener('blur',mark);addEventListener('pagehide',mark);document.addEventListener('visibilitychange',vis);
+    timer=setTimeout(()=>{
+      removeEventListener('blur',mark);removeEventListener('pagehide',mark);document.removeEventListener('visibilitychange',vis);
+      if(left||document.hidden)return;
+      if(!dlg.open)open();
+      const f=document.getElementById('add-fallback');if(f)f.open=true;
+    },2500);
+  }
+  function open(){render();if(!dlg.open)dlg.showModal();document.getElementById('add-title').focus();}
+  document.getElementById('add-btn').onclick=open;
+  document.getElementById('add-x').onclick=()=>dlg.close();
+  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+  // Chrome 자체 설치 배너는 막지 않고, 이벤트만 보관해 안내 창의 "바로 추가" 버튼에 쓴다.
+  addEventListener('beforeinstallprompt',e=>{
+    deferred=e;
+    const st=document.getElementById('add-steps');
+    if(dlg.open&&android&&st&&!document.getElementById('add-install')){st.insertAdjacentHTML('beforebegin',installBtn);wire();}
+  });
+  addEventListener('appinstalled',()=>{deferred=null;});
+  // 카톡 안: 맨 위 1/2단계 카드
+  if(kakao){
+    const kt=document.getElementById('kt'),a=document.getElementById('kt-open');
+    kt.hidden=false;document.getElementById('kt-title').textContent='먼저 '+target+'에서 열어 주세요';
+    a.textContent=target+'에서 열기';a.href=extHref();a.onclick=watchExt;
+  }
+  // 카톡에서 막 넘어온 경우: 2/2단계 안내를 바로 띄운다(주소에서 add를 지웠으니 새로고침하면 다시 안 뜬다).
+  if(arrived&&!kakao&&!standalone)setTimeout(open,300);
+})();
+
+// ---- 메뉴: 대관 시트 [바로가기] 탭에서 받아 그린다(못 받으면 위에 적힌 메뉴 그대로). ----
+// 순서·숨김은 각자 휴대폰에 저장. 위 두 개는 큰 타일, 나머지는 목록.
+const Menu=(function(){
+  const MK='teumsai-menu',SK='teumsai-menu-src',nav=document.querySelector('nav'),top=document.getElementById('menu-top'),list=document.getElementById('menu-list'),hid=document.getElementById('menu-hidden'),btn=document.getElementById('menu-edit');
+  const ED='<span class="ed"><button type="button" data-mv="-1" aria-label="위로"><svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></button><button type="button" data-mv="1" aria-label="아래로"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="eye" data-eye aria-label="숨기기"><svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.8"/></svg></button></span>';
   const EYE_ON='<svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.8"/></svg>',EYE_OFF='<svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 5.6A10 10 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-3 3.8M6.4 6.9C3.9 8.6 2.5 12 2.5 12s3.5 6.5 9.5 6.5a9.6 9.6 0 0 0 4.2-.9M9.9 9.9a2.8 2.8 0 0 0 4 4"/></svg>';
-  let st={order:DEF.slice(),off:[]};
-  try{const v=JSON.parse(localStorage.getItem(MK)||'null');if(v&&Array.isArray(v.order)){const known=v.order.filter(id=>items[id]);DEF.forEach((id,i)=>{if(!known.includes(id))known.splice(Math.min(i,known.length),0,id);});st={order:known,off:(v.off||[]).filter(id=>items[id])};}}catch(e){}
-  const save=()=>{try{localStorage.setItem(MK,JSON.stringify(st))}catch(e){}};
-  let editing=false;
+  // 시트의 "아이콘" 칸 값 → 위 메뉴에 이미 있는 아이콘을 빌려 쓴다. 링크는 새 아이콘.
+  const ICON_FROM={'카페':'cafe','일정':'calendar','대관':'booking','의상':'costume','카톡':'notice','인스타':'instagram'};
+  const ICONS={};Object.entries(ICON_FROM).forEach(([k,id])=>{const i=nav.querySelector(`a[data-id="${id}"] i`);if(i)ICONS[k]=i.outerHTML;});
+  ICONS['링크']='<i aria-hidden="true" style="--accent:#6b6b73;--soft:rgba(120,120,128,0.16)"><svg viewBox="0 0 28 28"><path d="M12 16a5 5 0 0 0 7.1 0l3.5-3.5a5 5 0 0 0-7.1-7.1L14 7"/><path d="M16 12a5 5 0 0 0-7.1 0l-3.5 3.5a5 5 0 0 0 7.1 7.1L14 21"/></svg></i>';
+  let items={},DEF=[],st={order:[],off:[]},editing=false,pending=null;
+  function collect(){
+    items={};nav.querySelectorAll('a[data-id]').forEach(a=>{items[a.dataset.id]=a;if(!a.querySelector('.ed'))a.insertAdjacentHTML('beforeend',ED);});
+    if(items.calendar?.hostname==='calendar.google.com')document.getElementById('today').href=items.calendar.href;
+    DEF=Object.keys(items);st={order:DEF.slice(),off:[]};
+    try{const v=JSON.parse(localStorage.getItem(MK)||'null');if(v&&Array.isArray(v.order)){const known=v.order.filter(id=>items[id]);DEF.forEach((id,i)=>{if(!known.includes(id))known.splice(Math.min(i,known.length),0,id);});st={order:known,off:(v.off||[]).filter(id=>items[id])};}}catch(e){}
+  }
+  // 저장할 때 지금 없는 메뉴의 순서·숨김도 남겨 둔다(잠깐 빠졌다 돌아와도 그대로).
+  const save=()=>{try{const v=JSON.parse(localStorage.getItem(MK)||'null')||{},keep=(v.order||[]).filter(id=>!items[id]);localStorage.setItem(MK,JSON.stringify({order:st.order.concat(keep),off:st.off.concat((v.off||[]).filter(id=>!items[id]))}))}catch(e){}};
   function render(){
     const vis=st.order.filter(id=>!st.off.includes(id));
     if(editing){top.hidden=true;st.order.forEach(id=>{const a=items[id];list.appendChild(a);a.classList.toggle('off',st.off.includes(id));const ey=a.querySelector('[data-eye]'),off=st.off.includes(id);ey.innerHTML=off?EYE_OFF:EYE_ON;ey.setAttribute('aria-label',off?'다시 보이기':'숨기기');});
@@ -179,6 +288,24 @@ if(matchMedia('(display-mode:standalone)').matches||navigator.standalone)documen
     if(on&&!r){btn.insertAdjacentHTML('afterend','<button type="button" id="menu-reset" class="link-btn">기본 순서로</button>');nav.insertAdjacentHTML('afterbegin','<p class="menu-hint" id="menu-hint">위 두 개가 큰 버튼으로 보여요</p>');}
     if(!on){r&&r.remove();const h=document.getElementById('menu-hint');h&&h.remove();}
     render();
+    if(!on&&pending){const p=pending;pending=null;apply(p);}
+  }
+  const valid=m=>Array.isArray(m)&&m.length&&m.every(x=>x&&typeof x.id==='string'&&x.id&&typeof x.name==='string'&&x.name&&typeof x.url==='string'&&/^https:\/\/[^\s"'<>]+$/.test(x.url));
+  function build(x){
+    const a=document.createElement('a');a.dataset.id=x.id;a.href=x.url;
+    a.insertAdjacentHTML('afterbegin',ICONS[/^https:\/\/(www\.)?instagram\.com\//.test(x.url)?'인스타':x.icon]||ICONS['링크']);
+    const sp=document.createElement('span'),b=document.createElement('b');b.textContent=x.name;sp.appendChild(b);
+    if(x.desc){const sm=document.createElement('small');String(x.desc).split(/(\S+ 전용)/).forEach((t,i)=>{if(!t)return;if(i%2){const em=document.createElement('em');em.textContent=t;sm.appendChild(em);}else sm.appendChild(document.createTextNode(t));});sp.appendChild(sm);}
+    a.appendChild(sp);
+    if(standalone){a.target='_blank';a.rel='noopener noreferrer';}
+    return a;
+  }
+  function apply(m){
+    if(!valid(m))return;
+    if(editing){pending=m;return;}
+    nav.querySelectorAll('a[data-id]').forEach(a=>a.remove());
+    m.forEach(x=>list.appendChild(build(x)));
+    collect();render();
   }
   btn.addEventListener('click',()=>setEditing(!editing));
   document.addEventListener('click',e=>{
@@ -189,7 +316,19 @@ if(matchMedia('(display-mode:standalone)').matches||navigator.standalone)documen
     else if(b.hasAttribute('data-eye')){st.off=st.off.includes(id)?st.off.filter(x=>x!==id):[...st.off,id];}
     save();render();b.focus();
   });
+  collect();
+  // 지난번에 받아 둔 시트 메뉴가 있으면 바로 그린다(서버 응답을 기다리지 않게).
+  try{
+    const cached=JSON.parse(localStorage.getItem(SK)||'null');
+    // 이전에 저장한 의상실 구글 주소가 첫 화면에 잠깐 나타나지 않게 한다.
+    if(valid(cached)){
+      const costume=cached.find(x=>x.id==='costume');
+      if(costume && /^https:\/\/(script|docs)\.google\.com\//.test(costume.url)) costume.url=items.costume.href;
+      apply(cached);
+    }
+  }catch(e){}
   render();
+  return{fromServer(m){if(!valid(m))return;const j=JSON.stringify(m);if(j===localStorage.getItem(SK))return;try{localStorage.setItem(SK,j)}catch(e){}apply(m);}};
 })();
 
 const API='https://script.google.com/macros/s/AKfycbwfq0bkDxbKpfM4j1_sU09m58PmIpaKScA9Ejrj7EDOkYU1R6uE__7x1UDQyDDc6m9R/exec?action=home';
@@ -206,6 +345,7 @@ function applyRules(r){
 let shownDay='',loadedAt=0,loading=false;
 function showHome(d){
   applyRules(d.rules);
+  if(d.menu)Menu.fromServer(d.menu);
   const box=document.getElementById('today'),txt=document.getElementById('today-text');
   box.hidden=false;shownDay=todayKST();
   const evs=(d.events||[]);
@@ -293,7 +433,7 @@ const dlg=document.getElementById('my');
 document.getElementById('mybtn').onclick=()=>{calcWith();calcRet();calcStage();dlg.showModal();};
 document.getElementById('my-x').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
-// 바로 열기 링크: teumsai.github.io/home#dday, #dday-with, #dday-return, #dday-stage
+// 바로 열기 링크: /home/#dday, #dday-with, #dday-return, #dday-stage
 function openFromHash(){
   const m=location.hash.match(/^#dday(?:-(with|return|stage))?$/);if(!m)return;
   const tab={with:'with',return:'ret',stage:'stage'}[m[1]];
